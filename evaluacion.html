@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluación — Descubriendo a La Pincoya</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav class="topbar">
+    <a href="index.html" class="back">← Volver al inicio</a>
+  </nav>
+
+  <main class="content">
+    <h1>🎯 Evaluación Final</h1>
+    <p class="lead">10 preguntas para demostrar lo que aprendiste. ¡Suerte!</p>
+
+    <div id="quiz-container">
+      <div class="quiz-progress">
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+        <p id="progress-text">Pregunta 1 de 10</p>
+      </div>
+      <div id="quiz-question"></div>
+      <div id="quiz-options"></div>
+      <div id="quiz-feedback"></div>
+      <button id="next-btn" class="btn btn-primary" style="display:none">Siguiente →</button>
+    </div>
+
+    <div id="quiz-result" style="display:none">
+      <h2 id="result-title"></h2>
+      <p id="result-score" class="score"></p>
+      <p id="result-message"></p>
+      <div class="nav-buttons">
+        <button id="restart-btn" class="btn btn-primary">🔄 Intentar de nuevo</button>
+        <a href="index.html" class="btn">🏠 Inicio</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
