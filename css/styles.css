@@ -522,6 +522,72 @@ body.home { overflow-x: hidden; position: relative; }
   margin-bottom: 2rem;
 }
 
+/* ============================================ IMÁGENES ============================================ */
+
+.hero-image {
+  display: block;
+  max-width: 420px;
+  width: 90%;
+  margin: 1.5rem auto;
+  border-radius: 24px;
+  box-shadow: var(--sombra-fuerte);
+  border: 4px solid var(--blanco);
+}
+
+.section-image {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 1rem auto;
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+
+.image-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+
+.image-row img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+
+.image-row.reverse { grid-template-columns: 1fr 1fr; }
+.image-row.reverse img { order: 2; }
+.image-row.reverse .text { order: 1; }
+
+.dance-card img {
+  width: 100%;
+  max-width: 280px;
+  margin: 0.75rem auto 0;
+  border-radius: 10px;
+  display: block;
+  border: 3px solid rgba(255,255,255,0.4);
+}
+
+.mito-hero {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  margin: 1rem auto 1.5rem;
+  border-radius: 16px;
+  box-shadow: var(--sombra);
+}
+
+.inline-image-small {
+  display: block;
+  max-width: 300px;
+  width: 100%;
+  margin: 1rem auto;
+  border-radius: 12px;
+  box-shadow: var(--sombra);
+}
+
 /* ============================================ RESPONSIVE ============================================ */
 
 @media (max-width: 600px) {
@@ -532,4 +598,7 @@ body.home { overflow-x: hidden; position: relative; }
   .nav-buttons { flex-direction: column; }
   .nav-buttons .btn { width: 100%; text-align: center; }
   #match-game { grid-template-columns: 1fr; }
+  .image-row, .image-row.reverse { grid-template-columns: 1fr; }
+  .image-row.reverse img { order: unset; }
+  .image-row.reverse .text { order: unset; }
 }
